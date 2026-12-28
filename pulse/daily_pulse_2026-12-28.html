@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日市場脈搏 — 2026-12-28</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:#0b0f19; color:#f3f4f6; font-family:'Outfit','Noto Sans TC',sans-serif; line-height:1.6; padding:2rem; }
+.container { max-width:1200px; margin:0 auto; }
+
+/* Hero */
+.hero {
+    background:linear-gradient(135deg,rgba(22,30,49,.9),rgba(13,18,30,.9));
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px; padding:3rem; margin-bottom:2rem;
+    position:relative; overflow:hidden;
+}
+.hero::before {
+    content:''; position:absolute; top:-50%; right:-20%;
+    width:400px; height:400px;
+    background:radial-gradient(circle,rgba(59,130,246,.15),transparent 70%);
+    pointer-events:none;
+}
+.hero h1 { font-size:2.2rem; font-weight:700; margin-bottom:.4rem; }
+.hero .subtitle { color:#9ca3af; font-size:1.05rem; }
+.badge {
+    display:inline-flex; align-items:center; gap:.5rem;
+    background:rgba(59,130,246,.15); border:1px solid rgba(59,130,246,.3);
+    padding:.35rem .9rem; border-radius:100px;
+    font-size:.8rem; font-weight:600; color:#3b82f6; margin-bottom:1.2rem;
+}
+
+/* Section card */
+.section {
+    background:rgba(22,30,49,.7); border:1px solid rgba(255,255,255,.08);
+    border-radius:20px; padding:2rem; margin-bottom:1.5rem;
+    backdrop-filter:blur(12px);
+    overflow-x:auto;
+}
+.section h2 {
+    font-size:1.35rem; font-weight:600; margin-bottom:1.2rem;
+    display:flex; align-items:center; gap:.6rem;
+    border-bottom:1px solid rgba(255,255,255,.05); padding-bottom:.8rem;
+}
+
+/* Tables */
+table { width:100%; border-collapse:collapse; font-size:.95rem; }
+th {
+    color:#9ca3af; font-weight:500; padding:.7rem .8rem;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    font-size:.75rem; text-transform:uppercase; letter-spacing:.5px;
+    text-align:left;
+}
+td { padding:.7rem .8rem; border-bottom:1px solid rgba(255,255,255,.04); }
+tr:hover td { background:rgba(255,255,255,.02); }
+
+.ticker-badge {
+    display:inline-block; font-weight:700; padding:.2rem .5rem;
+    border-radius:6px; font-size:.8rem;
+    background:rgba(59,130,246,.15); color:#3b82f6;
+    border:1px solid rgba(59,130,246,.3);
+}
+
+/* Sector bars */
+.sector-row {
+    display:grid; grid-template-columns:160px 1fr 80px;
+    align-items:center; gap:.8rem; margin-bottom:.6rem;
+}
+.sector-label { font-size:.9rem; font-weight:500; white-space:nowrap; }
+.sector-bar-container {
+    height:14px; background:rgba(255,255,255,.05); border-radius:7px;
+    overflow:hidden;
+}
+.sector-bar { height:100%; border-radius:7px; transition:width .4s ease; }
+.sector-value { font-size:.9rem; font-weight:600; text-align:right; }
+
+/* Two-column layout */
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+@media (max-width:768px) {
+    body { padding:1rem; }
+    .hero { padding:1.5rem; }
+    .hero h1 { font-size:1.6rem; }
+    .grid-2 { grid-template-columns:1fr; }
+    .sector-row { grid-template-columns:120px 1fr 60px; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar-track { background:#0f172a; border-radius:4px; }
+::-webkit-scrollbar-thumb { background:#334155; border-radius:4px; }
+::-webkit-scrollbar-thumb:hover { background:#475569; }
+* { scrollbar-width:thin; scrollbar-color:#334155 #0f172a; }
+
+.footer {
+    text-align:center; color:#6b7280; font-size:.8rem;
+    margin-top:2rem; padding-top:1.5rem;
+    border-top:1px solid rgba(255,255,255,.05);
+}
+a { color:#3b82f6; text-decoration:none; }
+a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Hero -->
+    <div class="hero">
+        <span class="badge">📊 Daily Pulse</span>
+        <h1>📊 每日市場脈搏</h1>
+        <p class="subtitle">2026-12-28 — Whale Tracker 市場摘要報告</p>
+    </div>
+
+    <!-- 1. Macro Dashboard -->
+    <div class="section">
+        <h2>🌍 總經儀表板 (今日表現)</h2>
+        <table>
+            <thead>
+                <tr><th>指標</th><th>價格</th><th>漲跌幅</th><th></th></tr>
+            </thead>
+            <tbody><tr>
+            <td>S&amp;P 500</td>
+            <td style="font-weight:600;">7,430.9</td>
+            <td style="color:#10b981;font-weight:600;">+0.71%</td>
+            <td style="color:#10b981;font-size:1.1rem;">▲</td>
+        </tr><tr>
+            <td>NASDAQ</td>
+            <td style="font-weight:600;">25,187</td>
+            <td style="color:#10b981;font-weight:600;">+0.63%</td>
+            <td style="color:#10b981;font-size:1.1rem;">▲</td>
+        </tr><tr>
+            <td>VIX</td>
+            <td style="font-weight:600;">16.99</td>
+            <td style="color:#10b981;font-weight:600;">+14.64%</td>
+            <td style="color:#10b981;font-size:1.1rem;">▲</td>
+        </tr><tr>
+            <td>10Y 國債</td>
+            <td style="font-weight:600;">5.02</td>
+            <td style="color:#f43f5e;font-weight:600;">-0.20%</td>
+            <td style="color:#f43f5e;font-size:1.1rem;">▼</td>
+        </tr><tr>
+            <td>美元指數</td>
+            <td style="font-weight:600;">106.4</td>
+            <td style="color:#10b981;font-weight:600;">+0.36%</td>
+            <td style="color:#10b981;font-size:1.1rem;">▲</td>
+        </tr><tr>
+            <td>黃金</td>
+            <td style="font-weight:600;">3,600.3</td>
+            <td style="color:#f43f5e;font-weight:600;">-1.27%</td>
+            <td style="color:#f43f5e;font-size:1.1rem;">▼</td>
+        </tr><tr>
+            <td>BTC</td>
+            <td style="font-weight:600;">48,558</td>
+            <td style="color:#f43f5e;font-weight:600;">-1.38%</td>
+            <td style="color:#f43f5e;font-size:1.1rem;">▼</td>
+        </tr></tbody>
+        </table>
+    </div>
+
+    <!-- 2. Whale movers -->
+    <div class="grid-2">
+        <div class="section">
+            <h2>🟢 鯨魚持股漲幅榜 (Top 10)</h2>
+            <table>
+                <thead><tr><th>#</th><th>標的</th><th>漲跌幅</th><th>持有機構</th></tr></thead>
+                <tbody><tr>
+                <td>1</td>
+                <td><span class="ticker-badge">CLRB</span></td>
+                <td style="color:#10b981;font-weight:600;">+106.90%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock</td>
+            </tr><tr>
+                <td>2</td>
+                <td><span class="ticker-badge">XIFR</span></td>
+                <td style="color:#10b981;font-weight:600;">+95.64%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Millennium, Citadel</td>
+            </tr><tr>
+                <td>3</td>
+                <td><span class="ticker-badge">NUCL</span></td>
+                <td style="color:#10b981;font-weight:600;">+48.12%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Citadel</td>
+            </tr><tr>
+                <td>4</td>
+                <td><span class="ticker-badge">REBN</span></td>
+                <td style="color:#10b981;font-weight:600;">+47.61%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Citadel</td>
+            </tr><tr>
+                <td>5</td>
+                <td><span class="ticker-badge">RGP</span></td>
+                <td style="color:#10b981;font-weight:600;">+42.08%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Millennium, Citadel</td>
+            </tr><tr>
+                <td>6</td>
+                <td><span class="ticker-badge">MWYN</span></td>
+                <td style="color:#10b981;font-weight:600;">+40.94%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Citadel</td>
+            </tr><tr>
+                <td>7</td>
+                <td><span class="ticker-badge">HCAC</span></td>
+                <td style="color:#10b981;font-weight:600;">+33.79%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Millennium</td>
+            </tr><tr>
+                <td>8</td>
+                <td><span class="ticker-badge">SPWR</span></td>
+                <td style="color:#10b981;font-weight:600;">+28.62%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Millennium, Citadel</td>
+            </tr><tr>
+                <td>9</td>
+                <td><span class="ticker-badge">FLD</span></td>
+                <td style="color:#10b981;font-weight:600;">+28.10%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock</td>
+            </tr><tr>
+                <td>10</td>
+                <td><span class="ticker-badge">CMRC</span></td>
+                <td style="color:#10b981;font-weight:600;">+28.00%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Citadel</td>
+            </tr></tbody>
+            </table>
+        </div>
+        <div class="section">
+            <h2>🔴 鯨魚持股跌幅榜 (Top 10)</h2>
+            <table>
+                <thead><tr><th>#</th><th>標的</th><th>漲跌幅</th><th>持有機構</th></tr></thead>
+                <tbody><tr>
+                <td>1</td>
+                <td><span class="ticker-badge">CABO</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-60.16%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Millennium</td>
+            </tr><tr>
+                <td>2</td>
+                <td><span class="ticker-badge">ATER</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-31.85%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Citadel</td>
+            </tr><tr>
+                <td>3</td>
+                <td><span class="ticker-badge">AUC</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-26.64%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock</td>
+            </tr><tr>
+                <td>4</td>
+                <td><span class="ticker-badge">SMST</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-14.71%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Citadel</td>
+            </tr><tr>
+                <td>5</td>
+                <td><span class="ticker-badge">MSTZ</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-14.05%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Citadel</td>
+            </tr><tr>
+                <td>6</td>
+                <td><span class="ticker-badge">AIIO</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-12.30%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Millennium</td>
+            </tr><tr>
+                <td>7</td>
+                <td><span class="ticker-badge">PMN</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-12.22%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Millennium, Citadel</td>
+            </tr><tr>
+                <td>8</td>
+                <td><span class="ticker-badge">TOP</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-12.11%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">Millennium</td>
+            </tr><tr>
+                <td>9</td>
+                <td><span class="ticker-badge">PIII</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-12.11%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock, Citadel</td>
+            </tr><tr>
+                <td>10</td>
+                <td><span class="ticker-badge">UG</span></td>
+                <td style="color:#f43f5e;font-weight:600;">-11.41%</td>
+                <td style="color:#9ca3af;font-size:.85rem;">BlackRock</td>
+            </tr></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- 3. Sector performance -->
+    <div class="section">
+        <h2>🏭 板塊表現 (今日)</h2>
+        
+        <div class="sector-row">
+            <div class="sector-label">通訊服務 <span style="color:#6b7280;">(XLC)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:100.0%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+1.21%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">房地產 <span style="color:#6b7280;">(XLRE)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:98.2%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+1.19%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">金融 <span style="color:#6b7280;">(XLF)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:86.4%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+1.04%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">醫療保健 <span style="color:#6b7280;">(XLV)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:79.1%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.96%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">能源 <span style="color:#6b7280;">(XLE)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:72.6%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.88%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">原物料 <span style="color:#6b7280;">(XLB)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:70.4%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.85%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">公用事業 <span style="color:#6b7280;">(XLU)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:64.9%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.78%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">必需消費 <span style="color:#6b7280;">(XLP)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:59.9%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.72%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">工業 <span style="color:#6b7280;">(XLI)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:53.5%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.65%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">非必需消費 <span style="color:#6b7280;">(XLY)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:43.3%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.52%</div>
+        </div>
+        <div class="sector-row">
+            <div class="sector-label">科技 <span style="color:#6b7280;">(XLK)</span></div>
+            <div class="sector-bar-container">
+                <div class="sector-bar" style="width:37.2%;background:#10b981;float:right;"></div>
+            </div>
+            <div class="sector-value" style="color:#10b981;">+0.45%</div>
+        </div>
+    </div>
+
+    
+        <div class="section">
+            <h2>📰 AI 今日財經要聞與情緒分析</h2>
+            <div style="background:rgba(255,255,255,0.02); padding:1.5rem; border-radius:12px; border:1px solid rgba(255,255,255,0.05); font-size:0.95rem; line-height:1.8;">
+                <h3>1. 今日市場情緒總結</h3>
+<p><strong>今日全球市場整體情緒呈現「高檔觀望與地緣政策恐慌交織」，核心焦點聚焦於美國晶片法案與地緣政治對半導體供應鏈的短期衝擊，同時市場對 AI 軟體變現能力的疑慮升溫，資金轉向硬體次世代技術（CPO/矽光子）與高殖利率避險資產。</strong></p>
+<hr />
+<h3>2. 今日核心要聞與解析</h3>
+<ul>
+<li>
+<p><strong>【晶片法案與地緣政治雙重打擊，半導體與台股劇烈震盪】</strong>
+  川普再提及台海風險與晶片法案衝擊，引發台股盤中一度重挫逾 800 點並引發國安基金護盤，同時新加坡起訴涉嫌轉移 H800 伺服器之企業，顯示美方出口管制正進入嚴格執法階段。
+  <em>解析：地緣政治與美國貿易政策的不確定性持續打壓半導體估值，全球供應鏈面臨合規成本上升與籌碼短期清洗的壓力。</em></p>
+</li>
+<li>
+<p><strong>【輝達首款 CPO 產品出貨，矽光子國家隊成形】</strong>
+  輝達採用 CPO（共同封裝光學）技術的交換器開始出貨，且台灣經濟部攜手 20 大廠推動矽光子產業鏈，預估 2031 年創造 1.7 兆元產值。
+  <em>解析：摩爾定律放緩下，「光進銅退」趨勢全面加速，CPO 與矽光子將成為 AI 算力中心突破耗能 bottlenecks 的關鍵硬體主線。</em></p>
+</li>
+<li>
+<p><strong>【OpenAI 營收大幅落後目標，AI 商業化與高估值遇警訊】</strong>
+  OpenAI 11 月營收較第四季目標落後 42%，引發市場對其 2027 年 IPO 與 1.25 兆美元估值的疑慮，紅杉資本前主管警示 2027 年可能面臨 AI 融資寒冬。
+  <em>解析：市場對 AI 基礎建設的投資正在轉向嚴格的 ROI（投資報酬率）檢視，純 AI 軟體應用企業若無法實現盈利變現，將面臨估值修修正。</em></p>
+</li>
+<li>
+<p><strong>【人形機器人商業化時程明確，台美供應鏈飆漲】</strong>
+  產業分析指出人形機器人回本週期大幅縮短至 1.1 年，帶動相關概念股（如和大、穎漢等）逆勢強攻停利。
+  <em>解析：在製造業缺工潮下，人形機器人已從「概念展示」轉向「具體算帳的商業投入」，成為科技板塊中具備實質題材支撐的資金避風港。</em></p>
+</li>
+</ul>
+<hr />
+<h3>3. 個人持倉影響評估</h3>
+<h4>【長期持有（核心部位）】</h4>
+<ul>
+<li><strong>NVDA（輝達）｜ 評估：中性偏利多</strong></li>
+<li><strong>原因</strong>：CPO 技術產品正式出貨確認了其在次世代 AI 算力架構的絕對領先；新加坡執法事件反映其晶片需求持續熾熱。雖 OpenAI 成長放緩可能影響短期市場軟體情緒，但硬體算力龍頭地位依然穩固。</li>
+<li><strong>TSM（台積電 ADR）｜ 評估：短期偏利空，中長線中性</strong></li>
+<li><strong>原因</strong>：川普地緣政治言論與晶片法案變數衝擊市場情緒，引發短期外資拋售；然台廠全面布局矽光子與先進封裝，基本面龍頭壁壘並未被破壞。</li>
+<li><strong>GOOGL（Alphabet）｜ 評估：中性偏利利多</strong></li>
+<li><strong>原因</strong>：競爭對手 OpenAI 成長引擎熄火與融資疑慮，給予 Alphabet 憑藉強大現金流、自有雲端生態與 Gemini 模型進行長線反超的戰略空間。</li>
+<li><strong>TSLA（特斯拉）｜ 評估：中性偏利多</strong></li>
+<li><strong>原因</strong>：人形機器人回本週期（1.1年）的市場共識形成，有助於資本市場給予 Optimus 機器人業務更高且具體化的估值溢價。</li>
+<li><strong>SOXQ（費城半導體 ETF）｜ 評估：偏利空</strong></li>
+<li><strong>原因</strong>：受美方政策不確定性、監管升級及台股半導體權重股拉回影響，半導體板塊短期處於籌碼整理期。</li>
+<li><strong>VOO（S&amp;P 500 ETF）｜ 評估：中性</strong></li>
+<li><strong>原因</strong>：科技大盤雖面臨 AI 軟體估值檢視，但整體美股市場仍具備防禦性資金與宏觀經濟基本面支撐，呈高檔震盪格局。</li>
+<li><strong>IB01 / SGOV（超短期美國公債）｜ 評估：利多（避險屬性發揮）</strong></li>
+<li><strong>原因</strong>：地緣政治與股市波動加劇下，無風險超短期公債持續提供穩定高殖利率與極佳的資金避險功能。</li>
+<li><strong>BTCUSD（比特幣）｜ 評估：中性</strong></li>
+<li><strong>原因</strong>：今日新聞主要集中於實體半導體與 AI 政策，比特幣走勢主要跟隨總體宏觀流動性高檔震盪。</li>
+</ul>
+<hr />
+<h4>【短期持有（槓桿波段部位）】</h4>
+<ul>
+<li><strong>SOXL（3倍做多半導體 ETF）｜ 評估：極高風險 / 利空 ⚠️</strong></li>
+<li><strong>原因與風險提示</strong>：半導體板塊受晶片法案與地緣政治利空衝擊，3 倍槓桿將劇烈放大下行跌幅。<strong>特別注意：</strong> 近期大盤若呈現高檔劇烈洗盤（如暴跌後急拉），每日重置機制將產生嚴重的<strong>波動衰減（Volatility Decay）</strong>，即使標的指數回升，ETF 淨值亦可能永久受損，嚴禁長期持有，應嚴守波段停損紀律。</li>
+<li><strong>SPXL（3倍做多 S&amp;P 500 ETF）｜ 評估：高風險 / 偏利空 ⚠️</strong></li>
+<li><strong>原因與風險提示</strong>：標普 500 指數隨科技權重股拉回，槓桿效應會放大短線回撤幅度。在高檔震盪盤整期，每日複利重置同樣會帶來淨值磨損風險，建議縮短操作週期或降低槓桿曝險。</li>
+</ul>
+            </div>
+        </div>
+
+    
+
+    <div class="footer">
+        Generated by <b>Whale Tracker — Market Pulse</b> ｜ 2026-12-28 22:19
+    </div>
+</div>
+</body>
+</html>
